@@ -227,6 +227,7 @@ __marimo__/
 *.csv
 *.csv.gz
 *.safetensors
+*.parquet
 
 # CatBoost 학습 시 자동 생성되는 임시 로그/메타데이터
 catboost_info/
