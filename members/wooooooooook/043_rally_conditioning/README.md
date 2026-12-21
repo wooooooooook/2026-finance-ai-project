@@ -199,9 +199,9 @@ IC가 조금 높지만(0.077 vs 0.066), 1월 외 급등달(29개월)에서는 A�
 - 테스트 구간 평가 시점과 절차를 미리 정하기(최종 모델 확정 후 한 번만).
 - **044_long_horizon_flow**(Kim·Kang·Roh 2025 근거, 투자자 유형별 12개월 순매수 추가): 실행 결과 미채택, 기준선 D 유지.
 
-## 참고: 1월 효과 선행연구 (2026-12-12 웹 검색, 원문 미확인)
+## 참고: 1월 효과 선행연구 (2026-12-12 웹 검색, 2026-12-16 본문 확인 후 정정)
 
-`is_jan`의 근거. 검색 결과 요약을 바탕으로 정리했으므로 발표 인용 전 원문에서 표본 기간·방법을 확인할 것.
+`is_jan`의 근거. 본문 확인: 김기호(1991), 엄철준 외(2014, 1월·방법·결론 부분), 윤강인(2017), 황세운(2020), KCMI 포커스(2020), 이투데이. 나머지는 초록·재인용만 확인했다.
 
 ### 해외
 
@@ -213,18 +213,18 @@ IC가 조금 높지만(0.077 vs 0.066), 1월 외 급등달(29개월)에서는 A�
 | Roll (1983), *Journal of Portfolio Management* | 연말·연초 효과와 소형주 프리미엄 |
 | Jegadeesh & Titman (1993), *Journal of Finance* | 모멘텀 전략이 1월에는 손실(과거 패자가 1월에 반등) |
 
-(해외 목록은 웹 검색이 아니라 기억에 의존했다. 서지 정보 확인 필요.)
+(Rozeff·Kinney, Keim, Reinganum은 초록만 확인했고, Roll과 Jegadeesh·Titman은 기억에 의존했다.)
 
 ### 국내
 
 | 자료 | 기간 | 결론 |
 |---|---|---|
-| [한국재무관리학회지(1991), 「한국증권시장의 주가이상반응에 관한 연구 — 1월효과를 중심으로」](https://koreascience.kr/article/JAKO199108508043700.page) | 1980년대 | 1~4월 수익률이 유의하게 높음. 규모와는 큰 관련 없음 |
-| [Cheung, Leung & Wong (1994), *Small Business Economics*](https://ideas.repec.org/a/kap/sbusec/v6y1994i5p373-79.html) | 1982~1988 | 소형주 초과수익. 1월 수익률이 다른 달의 2~3배. 양도소득세가 없어 절세 매도 가설로는 설명 불가 |
-| [「한국 주식시장의 규모효과에 대한 재검증」(KCI)](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001917232) | 2000년대 이후 포함 | 2000년대 이후 규모효과는 사라졌으나 **1월에는 소형주 효과 확인**. 우리 평가 기간과 가장 가까움 |
+| [김기호(1991), 재무관리연구 8(2), 「한국증권시장의 주가이상반응에 관한 연구 — 1월효과를 중심으로」](https://koreascience.kr/article/JAKO199108508043700.page) | 1980년대 | 1~4월 수익률이 유의하게 높음. 규모와는 큰 관련 없음 |
+| [Cheung, Leung & Wong (1994), *Small Business Economics*](https://ideas.repec.org/a/kap/sbusec/v6y1994i5p373-79.html) | 1982~1988 | 소형주 초과수익. 1월 수익률이 다른 달의 2~3배. 당시(1980년대) 양도소득세가 없어 절세 매도 가설로는 설명 불가 |
+| [엄철준·이우백·박종원(2014), 재무관리연구 31(3), 「한국 주식시장의 규모효과에 대한 재검증」](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001917232) | 1990-07~2012-06 | 2000년대 이후 규모효과는 사라졌으나 **1월에는 소형주 효과 확인**. 우리 평가 기간과 가장 가까움 |
 | [윤강인(2017), 한국콘텐츠학회논문지, 「IMF 금융위기 전후 국내 주식시장의 1월효과 현상 및 효율성 분석」](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE07131191) | 1980~2016 | IMF 이전 1월·소형주 효과 확인, **IMF 이후(1999~2016) 1월 효과 미확인**(시장 전체 기준으로 보임 — 종목 간 상대수익을 보는 우리 결과와 직접 충돌하지 않을 수 있음) |
-| [고려대 박사논문, 「증권시장의 비효율성과 이상현상에 관한 실증연구」](https://dcollection.korea.ac.kr/srch/srchDetail/000000008938) | — | 1월 초 15일 소형주 − 대형주 수익률 차이 지속, 효과는 약해짐 |
-| [「The risk of earnings information uncertainty and the January effect in Korean stock markets」](https://www.researchgate.net/publication/286072527_The_risk_of_earnings_information_uncertainty_and_the_January_effect_in_Korean_stock_markets) | — | 강한 1월 효과. 실적 정보 불확실성으로 설명 안 됨 |
+| [양홍숙(2009), 고려대 석사논문, 「증권시장의 비효율성과 이상현상에 관한 실증연구」](https://dcollection.korea.ac.kr/srch/srchDetail/000000008938) | — | 1월 초 15일 소형주 − 대형주 수익률 차이 지속, 효과는 약해짐 |
+| [「The risk of earnings information uncertainty and the January effect in Korean stock markets」 = 김동철·신성호(2006), 증권학회지 35(4)](https://www.researchgate.net/publication/286072527_The_risk_of_earnings_information_uncertainty_and_the_January_effect_in_Korean_stock_markets) | 1988~2004 | 소형주의 1월 초과수익이 유의. 이익정보 불확실성에 대한 위험보상으로 **상당 부분 설명된다**(엄철준 외 2014의 재인용, 본문 미확인. 이전의 "설명 안 됨"은 오류) |
 | [홍춘욱(키움증권) 분석, 이투데이 보도](https://www.etoday.co.kr/news/view/1433428) | 2001년~ | 코스피 전체로는 뚜렷하지 않으나 소형주가 1월에 대형주 대비 1.5%p 초과수익(학술논문 아님) |
 
 ### 한국 특유의 원인 후보: 연말 대주주 양도세 회피 매도
